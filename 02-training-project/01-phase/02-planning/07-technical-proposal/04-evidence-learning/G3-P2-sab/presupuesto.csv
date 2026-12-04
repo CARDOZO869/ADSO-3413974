@@ -1,0 +1,18 @@
+Rubro,Categoria,Tipo,Cantidad,Costo_unitario,Meses,Subtotal,Contingencia,IVA,Componente_diagrama,Observacion
+Diseño y análisis,Directo,Único,1,6000000,1,=D2*E2,0,0,Frontend/API,Esfuerzo académico
+Desarrollo API,Directo,Único,1,13200000,1,=D3*E3,0,0,API,Esfuerzo académico
+Desarrollo frontend,Directo,Único,1,8800000,1,=D4*E4,0,0,Frontend,Esfuerzo académico
+Pruebas,Directo,Único,1,5000000,1,=D5*E5,0,0,API/DB,Esfuerzo académico
+Gestión del proyecto,Indirecto,Único,1,4000000,1,=D6*E6,0,0,Gestión,Esfuerzo académico
+Servidor API,Directo,Recurrente,1,1200000,12,=D7*E7*F7,0,0,API,Precio supuesto
+Base de datos,Directo,Recurrente,1,1800000,12,=D8*E8*F8,0,0,DB,Precio supuesto
+Respaldos,Directo,Recurrente,1,300000,12,=D9*E9*F9,0,0,DB,Precio supuesto
+Monitoreo,Directo,Recurrente,1,500000,12,=D10*E10*F10,0,0,API/DB,Precio supuesto
+Soporte,Indirecto,Recurrente,1,2000000,12,=D11*E11*F11,0,0,Soporte,Precio supuesto
+Licencias y dominio,Directo,Único,1,1500000,1,=D12*E12,0,0,Infraestructura,Validar licencias
+Subtotal,,,,,,=SUM(G2:G12),,,,
+Reserva de contingencia,,,,,,=G13*10%,=G13*10%,0,,Suma esperada simplificada; completar con matriz de riesgos
+IVA 19%,,,,,,=0,=0,=(G13+G14)*19%,,Se aplica al subtotal más reserva
+TOTAL,,,,,,=G13+G14+G15,=0,=I15,,
+Margen sobre precio,,,,,,=G16/(1-20%),,,,Precio de venta con margen 20%
+
